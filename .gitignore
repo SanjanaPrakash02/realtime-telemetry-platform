@@ -4,3 +4,7 @@ __pycache__/
 .terraform/
 *.tfstate*
 data/
+# Terraform
+**/.terraform/
+*.tfstate
+*.tfstate.backup

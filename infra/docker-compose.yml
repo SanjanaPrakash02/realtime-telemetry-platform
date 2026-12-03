@@ -36,6 +36,15 @@ services:
     depends_on:
       - influxdb
 
+  localstack:
+    image: localstack/localstack:4.0
+    container_name: telemetry-localstack
+    ports:
+      - "4566:4566"
+    environment:
+      - SERVICES=kinesis,s3,sns,iam,lambda
+      - DEFAULT_REGION=us-east-1
+
 volumes:
   influxdb-data:
   grafana-data:
